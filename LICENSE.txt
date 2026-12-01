@@ -1,4 +1,5 @@
-Copyright (c) 2026, HWPweb (aku-hafizulwananda.com),
+Copyright (c) 2026, HWPweb (Hafizul Wananda Putra, aku-hafizulwananda.com)
+with Reserved Font Names "HWP Sans Mono" and "HWP Serif Mono".
 
 Copyright (c) 2015-2026, Renzhi Li (aka. Belleve Invis, belleve@typeof.net),
 with Reserved Font Name "Iosevka".
@@ -6,7 +7,6 @@ with Reserved Font Name "Iosevka".
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
-
 
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
